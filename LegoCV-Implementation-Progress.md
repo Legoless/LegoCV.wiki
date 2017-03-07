@@ -53,6 +53,12 @@ Notes:
 | version.hpp                     | *Not supported*         | 0%         | 0%             | 0%        |
 | wimage.hpp                      |                         | 0%         | 0%             | 0%        |
 
+### OpenCV Features 2D
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| features2d.hpp                  |                         | 0%         | 0%             | 0%        |
+
 ### OpenCV Image Processing
 
 | File                            | LegoCV                  | API        | Implementation | Swift     |
