@@ -30,4 +30,4 @@ Notes:
 - *API is the headers that can be called in both Objective-C and Swift code*
 - *Implementation of Objective-C wrappers*
 - *Implementation of Swift extensions*
-- *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment.
+- *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment. Those parts of OpenCV will not be implemented in the future and likely have workarounds.*
