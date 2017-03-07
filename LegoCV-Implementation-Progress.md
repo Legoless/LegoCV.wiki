@@ -1,7 +1,7 @@
 This document describes in detail the progress of OpenCV framework implementation into LegoCV framework.
 
 Notes:
-- *API represent the headers that can be called in both Objective-C and Swift code*
+- *API represent the headers that can be called from both Objective-C and Swift code*
 - *Implementation of Objective-C wrappers*
 - *Implementation of Swift extensions*
 - *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment. Those parts of OpenCV will not be implemented in the future and likely have workarounds.*
