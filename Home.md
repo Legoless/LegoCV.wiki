@@ -1,6 +1,6 @@
-# Welcome to the LegoCV!
+# LegoCV Implementation Progress
 
-Entire implementation progress of OpenCV framework:
+This documents describes the progress of OpenCV framework conversion and implementation.
 
 ### OpenCV Core
 
@@ -8,8 +8,14 @@ Entire implementation progress of OpenCV framework:
 | ------------- | --------------------- |:----------:|:--------------:|:-----:|
 | base.hpp      | OCVTypes.h            | 100%       | 100%           | 0%    |
 | core.hpp      | OCVOperation.h        | 100%       | 5%             | 0%    |
-| imgproc.hpp   | OCVImageOperation.h   | 10%        | 5%             | 0%    |
 | mat.hpp       | OCVMat.h              | 90%        | 5%             | 0%    |
+
+### OpenCV Image Processing
+
+| File          | LegoCV                | API        | Implementation | Swift |
+| ------------- | --------------------- |:----------:|:--------------:|:-----:|
+| imgproc.hpp   | OCVImageOperation.h   | 10%        | 5%             | 0%    |
+
 
 Notes:
 - *API is the headers that can be called in both Objective-C and Swift code*
