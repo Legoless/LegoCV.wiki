@@ -27,7 +27,7 @@ Notes:
 | directx.hpp                     | *Not supported*         | 0%         | 0%             | 0%        |
 | eigen.hpp                       |                         | 0%         | 0%             | 0%        |
 | fast_math.hpp                   | *Not supported*         | 0%         | 0%             | 0%        |
-| Hal/*                           | *Not supported*         | 0%         | 0%             | 0%        |
+| hal/*                           | *Not supported*         | 0%         | 0%             | 0%        |
 | ippasync.hpp                    | *Not supported*         | 0%         | 0%             | 0%        |
 | mat.hpp                         | Mat                     | **90%**    | **50%**        | 0%        |
 | mat.inl.hpp                     | Mat                     | **75%**    | **50%**        | 0%        |
@@ -55,9 +55,13 @@ Notes:
 
 ### OpenCV Image Processing
 
-| File          | LegoCV                | API        | Implementation | Swift     |
-| ------------- | --------------------- |:----------:|:--------------:|:---------:|
-| imgproc.hpp   | OCVImageOperation     | **10%**    | **5%**         | 0%        |
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| distortion_model.hpp            | *Not supported*         | 0%         | 0%             | 0%        |
+| hal/*                           | *Not supported*         | 0%         | 0%             | 0%        |
+| imgproc_c.h                     | *Not supported*         | 0%         | 0%             | 0%        |
+| imgproc.hpp                     | OCVImageOperation       | **10%**    | **5%**         | 0%        |
+| types_c.h                       | *Not supported*         | 0%         | 0%             | 0%        |
 
 ### OpenCV Video IO
 
