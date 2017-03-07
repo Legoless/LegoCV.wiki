@@ -1,4 +1,4 @@
-This document describes in detail the progress of OpenCV framework implementation into LegoCV framework.
+This document describes in detail the progress of OpenCV framework implementation into LegoCV framework. First priority is to convert most classes to be usable in iOS environment.
 
 Notes:
 - *API represent the headers that can be called from both Objective-C and Swift code*
@@ -8,15 +8,17 @@ Notes:
 
 ### OpenCV Core
 
-| File            | LegoCV                  | API        | Implementation | Swift |
-| --------------- | ----------------------- |:----------:|:--------------:|:-----:|
-| affine.hpp      |                         | 0%         | 0%             | 0%    |
-| base.hpp        | Base                    | 100%       | 100%           | 0%    |
-| bufferpool.hpp  |                         | 0%         | 0%             | 0%    |
-| core_c.h        | *Not supported*         | 0%         | 0%             | 0%    |
-| core.hpp        | Algorithms, Operations  | 100%       | 5%             | 0%    |
-| mat.hpp         | Mat                     | 90%        | 5%             | 0%    |
-| persistence.hpp | Persistence             | 90%        | 10%            | 0%    |
+| File                            | LegoCV                  | API        | Implementation | Swift |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:-----:|
+| affine.hpp                      |                         | 0%         | 0%             | 0%    |
+| base.hpp                        | Base                    | 100%       | 100%           | 0%    |
+| bufferpool.hpp                  |                         | 0%         | 0%             | 0%    |
+| core_c.h                        | *Not supported*         | 0%         | 0%             | 0%    |
+| core.hpp                        | Algorithms, Operations  | 100%       | 5%             | 0%    |
+| cuda_stream_accessor.hpp        | *Not supported*         | 0%         | 0%             | 0%    |
+| cuda_types.h                    | *Not supported*         | 0%         | 0%             | 0%    |
+| mat.hpp                         | Mat                     | 90%        | 5%             | 0%    |
+| persistence.hpp                 | Persistence             | 90%        | 10%            | 0%    |
 
 ### OpenCV Image Processing
 
