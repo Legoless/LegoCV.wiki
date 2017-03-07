@@ -1,4 +1,10 @@
-This document describes the progress of OpenCV framework conversion and implementation.
+This document describes in detail the progress of OpenCV framework implementation into LegoCV framework.
+
+Notes:
+- *API is the headers that can be called in both Objective-C and Swift code*
+- *Implementation of Objective-C wrappers*
+- *Implementation of Swift extensions*
+- *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment. Those parts of OpenCV will not be implemented in the future and likely have workarounds.*
 
 ### OpenCV Core
 
@@ -26,8 +32,3 @@ This document describes the progress of OpenCV framework conversion and implemen
 | videoio_c.h   | *Not supported*       | 0%         | 0%             | 0%    |
 | videoio.hpp   |                       | 0%         | 0%             | 0%    |
 
-Notes:
-- *API is the headers that can be called in both Objective-C and Swift code*
-- *Implementation of Objective-C wrappers*
-- *Implementation of Swift extensions*
-- *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment. Those parts of OpenCV will not be implemented in the future and likely have workarounds.*
