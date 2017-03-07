@@ -1,6 +1,4 @@
-# LegoCV Implementation Progress
-
-This documents describes the progress of OpenCV framework conversion and implementation.
+This document describes the progress of OpenCV framework conversion and implementation.
 
 ### OpenCV Core
 
