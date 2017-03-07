@@ -4,7 +4,7 @@ Notes:
 - *API represent the headers that can be called from both Objective-C and Swift code*
 - *Implementation of Objective-C wrappers*
 - *Implementation of Swift extensions*
-- *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment. Those parts of OpenCV will not be implemented in the future and likely have workarounds.*
+- *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment. Those parts of OpenCV will not be implemented in the future and likely have workarounds. Cuda support will be added later, if OpenCV supports it on macOS.*
 
 ### OpenCV Core
 
@@ -16,7 +16,17 @@ Notes:
 | core_c.h                        | *Not supported*         | 0%         | 0%             | 0%    |
 | core.hpp                        | Algorithms, Operations  | 100%       | 5%             | 0%    |
 | cuda_stream_accessor.hpp        | *Not supported*         | 0%         | 0%             | 0%    |
-| cuda_types.h                    | *Not supported*         | 0%         | 0%             | 0%    |
+| cuda_types.hpp                  | *Not supported*         | 0%         | 0%             | 0%    |
+| cuda.hpp                        | *Not supported*         | 0%         | 0%             | 0%    |
+| cuda.inl.hpp                    | *Not supported*         | 0%         | 0%             | 0%    |
+| cvdef.h                         | *Not supported*         | 0%         | 0%             | 0%    |
+| cvstd.hpp                       | *Not supported*         | 0%         | 0%             | 0%    |
+| cvstd.inl.hpp                   | *Not supported*         | 0%         | 0%             | 0%    |
+| directx.hpp                     | *Not supported*         | 0%         | 0%             | 0%    |
+| eigen.hpp                       |                         | 0%         | 0%             | 0%    |
+| fast_math.hpp                   | *Not supported*         | 0%         | 0%             | 0%    |
+| Hal/*                           | *Not supported*         | 0%         | 0%             | 0%    |
+| ippasync.hpp                    | *Not supported*         | 0%         | 0%             | 0%    |
 | mat.hpp                         | Mat                     | 90%        | 5%             | 0%    |
 | persistence.hpp                 | Persistence             | 90%        | 10%            | 0%    |
 
