@@ -139,6 +139,17 @@ Notes:
 | ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
 | videostab.hpp                   |                         | 0%         | 0%             | 0%        |
 
+## Other
+
+Files in this section are present in OpenCV headers, but do not fit under any of the modules.
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| cvconfig.h                      | *Not supported*         | 0%         | 0%             | 0%        |
+| opencv_modules.hpp              | LegoCV.h                | **100%**   | **100%**       | **100%**  |
+| opencv.hpp                      | LegoCV.h                | **100%**   | **100%**       | **100%**  |
+| world.hpp                       | LegoCV.h                | **100%**   | **100%**       | **100%**  |
+
 ## Unsupported Modules
 
 The modules listed below are supported in OpenCV, but will not be supported in LegoCV.
