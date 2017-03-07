@@ -8,6 +8,8 @@ Notes:
 - *All values are approximate and are meant to track the progress.*
 - *If certain part of the OpenCV is not supported, chances are it is implemented in one of iOS or macOS frameworks.*
 
+All OpenCV headers are listed below and are grouped under specific modules.
+
 ### OpenCV Core
 
 | File                            | LegoCV                  | API        | Implementation | Swift     |
