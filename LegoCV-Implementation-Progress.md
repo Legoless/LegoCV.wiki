@@ -6,6 +6,7 @@ Notes:
 - *Implementation of Swift extensions*
 - *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment. Those parts of OpenCV will not be implemented in the future and likely have workarounds. Cuda support will be added later, if OpenCV supports it on macOS.*
 - *All values are approximate and are meant to track the progress.*
+- *If certain part of the OpenCV is not supported, chances are it is implemented in one of iOS or macOS frameworks.*
 
 ### OpenCV Core
 
@@ -30,7 +31,27 @@ Notes:
 | ippasync.hpp                    | *Not supported*         | 0%         | 0%             | 0%    |
 | mat.hpp                         | Mat                     | 90%        | 50%            | 0%    |
 | mat.inl.hpp                     | Mat                     | 75%        | 50%            | 0%    |
+| matx.hpp                        | *Not supported*         | 0%         | 0%             | 0%    |
+| neon_utils.hpp                  |                         | 0%         | 0%             | 0%    |
+| ocl_genbase.hpp                 |                         | 0%         | 0%             | 0%    |
+| ocl.hpp                         |                         | 0%         | 0%             | 0%    |
+| opengl.hpp                      |                         | 0%         | 0%             | 0%    |
+| operations.hpp                  | *Not supported*         | 0%         | 0%             | 0%    |
+| optim.hpp                       |                         | 0%         | 0%             | 0%    |
+| ovx.hpp                         | *Not supported*         | 0%         | 0%             | 0%    |
 | persistence.hpp                 | Persistence             | 90%        | 10%            | 0%    |
+| private.cuda.hpp                | *Not supported*         | 0%         | 0%             | 0%    |
+| private.hpp                     | *Not supported*         | 0%         | 0%             | 0%    |
+| ptr.inl.hpp                     | *Not supported*         | 0%         | 0%             | 0%    |
+| saturate.hpp                    | *Not supported*         | 0%         | 0%             | 0%    |
+| sse_utils.hpp                   | *Not supported*         | 0%         | 0%             | 0%    |
+| traits.hpp                      | *Not supported*         | 0%         | 0%             | 0%    |
+| types_c.h                       | *Not supported*         | 0%         | 0%             | 0%    |
+| types.hpp                       | Base                    | 10%        | 10%            | 0%    |
+| utility.hpp                     |                         | 0%         | 0%             | 0%    |
+| va_intel.hpp                    | *Not supported*         | 0%         | 0%             | 0%    |
+| version.hpp                     | *Not supported*         | 0%         | 0%             | 0%    |
+| wimage.hpp                      |                         | 0%         | 0%             | 0%    |
 
 ### OpenCV Image Processing
 
