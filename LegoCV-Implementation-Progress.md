@@ -4,7 +4,10 @@ This document describes the progress of OpenCV framework conversion and implemen
 
 | File            | LegoCV                  | API        | Implementation | Swift |
 | --------------- | ----------------------- |:----------:|:--------------:|:-----:|
+| affine.hpp      |                         | 0%         | 0%             | 0%    |
 | base.hpp        | Base                    | 100%       | 100%           | 0%    |
+| bufferpool.hpp  |                         | 0%         | 0%             | 0%    |
+| core_c.h        | *Not supported*         | 0%         | 0%             | 0%    |
 | core.hpp        | Algorithms, Operations  | 100%       | 5%             | 0%    |
 | mat.hpp         | Mat                     | 90%        | 5%             | 0%    |
 | persistence.hpp | Persistence             | 90%        | 10%            | 0%    |
@@ -27,3 +30,4 @@ Notes:
 - *API is the headers that can be called in both Objective-C and Swift code*
 - *Implementation of Objective-C wrappers*
 - *Implementation of Swift extensions*
+- *Not supported in LegoCV are mostly low-level C functions that are not supported in objective environment.
