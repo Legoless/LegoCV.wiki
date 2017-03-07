@@ -13,10 +13,17 @@ This documents describes the progress of OpenCV framework conversion and impleme
 
 ### OpenCV Image Processing
 
-| File          | LegoCV classes        | API        | Implementation | Swift |
+| File          | LegoCV                | API        | Implementation | Swift |
 | ------------- | --------------------- |:----------:|:--------------:|:-----:|
 | imgproc.hpp   | OCVImageOperation     | 10%        | 5%             | 0%    |
 
+### OpenCV Video IO
+
+| File          | LegoCV                | API        | Implementation | Swift |
+| ------------- | --------------------- |:----------:|:--------------:|:-----:|
+| cap_ios.h     | OCVCamera             | 100%       | 100%           | 0%    |
+| videoio_c.h   | *Not supported*       | 0%         | 0%             | 0%    |
+| videoio.hpp   |                       | 0%         | 0%             | 0%    |
 
 Notes:
 - *API is the headers that can be called in both Objective-C and Swift code*
