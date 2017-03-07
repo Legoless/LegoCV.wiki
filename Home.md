@@ -8,11 +8,10 @@ Entire implementation progress of OpenCV framework:
 | ------------- | --------------------- |:----------:|:--------------:|:-----:|
 | base.hpp      | OCVTypes.h            | 100%       | 100%           | 0%    |
 | core.hpp      | OCVOperation.h        | 100%       | 5%             | 0%    |
-| imgproc.hpp   | OCVImageOperation.h   | 10%        |
-| mat.hpp       | OCVMat.h              | 90%        |
+| imgproc.hpp   | OCVImageOperation.h   | 10%        | 5%             | 0%    |
+| mat.hpp       | OCVMat.h              | 90%        | 5%             | 0%    |
 
-*
-- API is the headers that can be called in both Objective-C and Swift code
-- Implementation of Objective-C wrappers
-- Implementation of Swift extensions
-*
+Notes:
+- *API is the headers that can be called in both Objective-C and Swift code*
+- *Implementation of Objective-C wrappers*
+- *Implementation of Swift extensions*
