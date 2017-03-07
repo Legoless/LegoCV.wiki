@@ -53,11 +53,31 @@ Notes:
 | version.hpp                     | *Not supported*         | 0%         | 0%             | 0%        |
 | wimage.hpp                      |                         | 0%         | 0%             | 0%        |
 
+### OpenCV Camera Calibration and 3D Reconstruction
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| calib3d.hpp                     |                         | 0%         | 0%             | 0%        |
+
 ### OpenCV Features 2D
 
 | File                            | LegoCV                  | API        | Implementation | Swift     |
 | ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
 | features2d.hpp                  |                         | 0%         | 0%             | 0%        |
+
+### OpenCV FLANN Clustering and Search in Multi-Dimensional Spaces
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| flann.hpp                       |                         | 0%         | 0%             | 0%        |
+
+### OpenCV Image Codecs
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| imgcodecs_c.h                   | *Not supported*         | 0%         | 0%             | 0%        |
+| ios.h                           |                         | 0%         | 0%             | 0%        |
+| imgcodecs.hpp                   |                         | 0%         | 0%             | 0%        |
 
 ### OpenCV Image Processing
 
@@ -69,11 +89,58 @@ Notes:
 | imgproc.hpp                     | OCVImageOperation       | **10%**    | **5%**         | 0%        |
 | types_c.h                       | *Not supported*         | 0%         | 0%             | 0%        |
 
+### OpenCV Machine Learning
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| ml.hpp                          |                         | 0%         | 0%             | 0%        |
+
+### OpenCV Object Detection
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| objdetect.hpp                   |                         | 0%         | 0%             | 0%        |
+
+### OpenCV Computational Photography
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| photo.hpp                       |                         | 0%         | 0%             | 0%        |
+
+### OpenCV Shape Distance and Matching
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| shape.hpp                       |                         | 0%         | 0%             | 0%        |
+
+### OpenCV Stitching
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| stitching.hpp                   |                         | 0%         | 0%             | 0%        |
+
+### OpenCV Video Analysis
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| video.hpp                       |                         | 0%         | 0%             | 0%        |
+
 ### OpenCV Video IO
 
-| File          | LegoCV                | API        | Implementation | Swift     |
-| ------------- | --------------------- |:----------:|:--------------:|:---------:|
-| cap_ios.h     | OCVCamera             | **100%**   | **100%**       | 0%        |
-| videoio_c.h   | *Not supported*       | 0%         | 0%             | 0%        |
-| videoio.hpp   |                       | 0%         | 0%             | 0%        |
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| cap_ios.h                       | OCVCamera               | **100%**   | **100%**       | 0%        |
+| videoio_c.h                     | *Not supported*         | 0%         | 0%             | 0%        |
+| videoio.hpp                     |                         | 0%         | 0%             | 0%        |
 
+### OpenCV Video Stabilization
+
+| File                            | LegoCV                  | API        | Implementation | Swift     |
+| ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| videostab.hpp                   |                         | 0%         | 0%             | 0%        |
+
+## Unsupported Modules
+
+The modules listed below are supported in OpenCV, but will not be supported in LegoCV.
+
+- highgui (High-level GUI)
