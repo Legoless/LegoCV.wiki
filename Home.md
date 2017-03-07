@@ -4,17 +4,18 @@ This documents describes the progress of OpenCV framework conversion and impleme
 
 ### OpenCV Core
 
-| File          | LegoCV                | API        | Implementation | Swift |
-| ------------- | --------------------- |:----------:|:--------------:|:-----:|
-| base.hpp      | OCVTypes.h            | 100%       | 100%           | 0%    |
-| core.hpp      | OCVOperation.h        | 100%       | 5%             | 0%    |
-| mat.hpp       | OCVMat.h              | 90%        | 5%             | 0%    |
+| File            | LegoCV                  | API        | Implementation | Swift |
+| --------------- | ----------------------- |:----------:|:--------------:|:-----:|
+| base.hpp        | Base/                   | 100%       | 100%           | 0%    |
+| core.hpp        | Algorithms/, Operations | 100%       | 5%             | 0%    |
+| mat.hpp         | Mat/                    | 90%        | 5%             | 0%    |
+| persistence.hpp | Persistence/            | 90%        | 10%             | 0%    |
 
 ### OpenCV Image Processing
 
 | File          | LegoCV                | API        | Implementation | Swift |
 | ------------- | --------------------- |:----------:|:--------------:|:-----:|
-| imgproc.hpp   | OCVImageOperation.h   | 10%        | 5%             | 0%    |
+| imgproc.hpp   | OCVImageOperation     | 10%        | 5%             | 0%    |
 
 
 Notes:
