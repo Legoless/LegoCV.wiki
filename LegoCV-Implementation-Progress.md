@@ -88,7 +88,7 @@ All OpenCV headers are listed below and are grouped under specific modules.
 | distortion_model.hpp            | *Not supported*         | 0%         | 0%             | 0%        |
 | hal/*                           | *Not supported*         | 0%         | 0%             | 0%        |
 | imgproc_c.h                     | *Not supported*         | 0%         | 0%             | 0%        |
-| imgproc.hpp                     | OCVImageOperation       | **10%**    | **5%**         | 0%        |
+| imgproc.hpp                     | ImageProcessing         | **50%**    | **5%**         | 0%        |
 | types_c.h                       | *Not supported*         | 0%         | 0%             | 0%        |
 
 ### OpenCV Machine Learning
