@@ -101,6 +101,8 @@ All OpenCV headers are listed below and are grouped under specific modules.
 
 | File                            | LegoCV                  | API        | Implementation | Swift     |
 | ------------------------------- | ----------------------- |:----------:|:--------------:|:---------:|
+| detection_based_tracker.hpp     |                         | 0%         | 0%             | 0%        |
+| objdetect_c.h                   | *Not supported*         | 0%         | 0%             | 0%        |
 | objdetect.hpp                   |                         | 0%         | 0%             | 0%        |
 
 ### OpenCV Computational Photography
